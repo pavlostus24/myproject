@@ -18,3 +18,5 @@ footer { padding: 20px; text-align: center; color: #555; }
   main { margin: 15px; }
   .menu a { display: inline-block; margin-bottom: 8px; }
 }
+.repo-link { margin-top: 28px; }
+.repo-link a { color: #24578c; }
