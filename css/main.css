@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f3f3f3;
+}
+header { background: #334b65; color: white; }
+nav { max-width: 900px; margin: auto; padding: 20px; }
+.logo { font-size: 22px; margin-bottom: 12px; }
+.menu a { color: white; margin-right: 16px; }
+.user-profile { margin-top: 12px; }
