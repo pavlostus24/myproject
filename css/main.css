@@ -9,3 +9,7 @@ nav { max-width: 900px; margin: auto; padding: 20px; }
 .logo { font-size: 22px; margin-bottom: 12px; }
 .menu a { color: white; margin-right: 16px; }
 .user-profile { margin-top: 12px; }
+main { max-width: 860px; margin: 30px auto; padding: 20px; background: white; }
+h1 { font-size: 28px; }
+section { margin-top: 24px; }
+p { line-height: 1.6; }
